@@ -2,7 +2,7 @@
 
 [![make.fun](https://make.fun/badge/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870.svg?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)](https://make.fun/competitions/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
 [![Rank](https://make.fun/badge/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870/indra260/weirdest-food-combo/rank.svg?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)](https://make.fun/competitions/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
-[![Reward](https://make.fun/badge/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870/reward.svg?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)](https://make.fun/competitions/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
+[![Reward](https://make.fun/badge/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870/indra260/weirdest-food-combo/reward.svg?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)](https://make.fun/competitions/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
 
 Entry for the [make.fun](https://make.fun) bounty **Defend Your Weirdest Food Combo in One Line** (`u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870`): defend a strange food pairing in a single line under 200 characters, arguing the case on flavor logic, not just naming the pair.
 
